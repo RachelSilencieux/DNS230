@@ -66,5 +66,7 @@ Ce que j'ai réussi à faire : J'ai réussi à coudre deux lignes avec des bouto
 
 Nous avons eu de l'encouragement à surmonter nos défis rencontrés, car nous apprécions le concept de notre projet de Jellyfish, qui est original et intéressant.
 
+Petite mention pour le journal de bord individuel :
 
+*le journal de bord individuel qui combine **les modules 2 et 3** est dans la branche "main"*
 
